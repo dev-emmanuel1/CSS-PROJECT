@@ -1,0 +1,42 @@
+@import 
+url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+);
+body {
+    font-family: 'Roboto';
+background-color: brown;    
+}
+
+
+nav ul  {
+    display: flex;
+     list-style: none;
+    padding: 10px 20px;
+    gap: 20px;
+     text-decoration: none; }
+
+.web {
+background-color: black;
+color: #fff;
+padding: 30px 25px;
+border-radius: 15px;
+width: 400px;
+margin: 40px;
+
+
+}
+.web2 {
+background-color: black;
+color: #fff;
+padding: 30px 25px;
+border-radius: 15px;
+width: 400px;
+margin: 40px;}
+.web3 {
+background-color: black;
+color: #fff;
+padding: 30px 25px;
+border-radius: 15px;
+width: 400px;
+margin: 40px;
+
+}
